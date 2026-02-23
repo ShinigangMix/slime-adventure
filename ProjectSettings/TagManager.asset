@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - platform
+  - Over
+  - heart1
+  - heart2
+  - heart3
+  - health
+  - Pause
+  - fruit
+  - sword
+  - sceneManager
+  - Boss
+  - tutorial
+  - startButton
+  - levelButton
+  - heartCollect
+  - heart4
+  - heart5
+  - heart6
+  - stageFinish
+  - firstEvent
+  - secondEvent
+  - thirdEvent
+  - fourthEvent
+  - Boss2
+  - bossKiller
+  - Audio
+  - credit
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - playerPass
+  - bossPass
+  - obstacleGround
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: foreground
+    uniqueID: 1570300959
+    locked: 0
+  - name: background
+    uniqueID: 2919111975
+    locked: 0
